@@ -1,0 +1,1 @@
+// Analytics integrated into campaign views. Page deprecated.
